@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @TheSophisticated
-- 👀 I’m interested in Machine Learning and Data science
-- 🌱 I’m currently learning how to work with tensorflow
+- 👀 I’m interested in Machine Learning and Networking
+- 🌱 I’m currently learning how to work with tensorflow and exploring rust
 - 💞️ I’m looking to collaborate on nothing for now
 - 📫 How to reach me you cant hehehe
 
