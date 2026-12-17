@@ -20,7 +20,7 @@
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 
 **Frameworks & Libraries:**  
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![Steamlit](https://img.shields.io/badge/Steamlit-8634b2?style=for-the-badge) ![ShadCN](https://img.shields.io/badge/ShadCN-b2343a?style=for-the-badge) ![Supabase](https://img.shields.io/badge/Supabase-b2a134?style=for-the-badge) ![Appwrite](https://img.shields.io/badge/Appwrite-b27334?style=for-the-badge)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-8634b2?style=for-the-badge) ![ShadCN](https://img.shields.io/badge/ShadCN-b2343a?style=for-the-badge) ![Supabase](https://img.shields.io/badge/Supabase-b2a134?style=for-the-badge) ![Appwrite](https://img.shields.io/badge/Appwrite-b27334?style=for-the-badge)
 
 **Tools & DevOps:**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-3444b2?style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=white) ![Nasm](https://img.shields.io/badge/Nasm-b2349f?style=for-the-badge)
