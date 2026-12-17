@@ -28,17 +28,7 @@
 **Databases:**  
 ![PosgreSQL](https://img.shields.io/badge/PosgreSQL-34b244?style=for-the-badge) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-## 📊 GitHub Stats
 
-<div align="center">
-
-![Ishaan Pandey's GitHub Stats](https://github-readme-stats.vercel.app/api?username=TheSophisticated&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=TheSophisticated&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TheSophisticated&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
 
 ## 🚀 Featured Projects
 
